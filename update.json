@@ -1,0 +1,303 @@
+{
+    "build":  1,
+    "name":  "1.0.0",
+    "shell":  1,
+    "notes":  "First version.",
+    "files":  [
+                  {
+                      "path":  "board-themes.css",
+                      "sha256":  "c965c320027299ebc5a731c2b12795354750500161f86b8eb525422054b3b406",
+                      "size":  7879
+                  },
+                  {
+                      "path":  "index.html",
+                      "sha256":  "073a3a722505efd8153da230b84b1c49cfb255c63d48b4eb764ad7d0e393774f",
+                      "size":  823
+                  },
+                  {
+                      "path":  "style.css",
+                      "sha256":  "65ed40e1bad385d838037561f0e43babbe5e70ed0f83802c7315599920ff1af6",
+                      "size":  12820
+                  },
+                  {
+                      "path":  "version.json",
+                      "sha256":  "8d6e8db61a8d7c31bc1eddda6b1759a871a7cf09b029ab225142270a78c6011b",
+                      "size":  95
+                  },
+                  {
+                      "path":  "js/app.js",
+                      "sha256":  "a9eba1ac2741d69e503e953f3738020c6fc036a5ac127be5407d8b70d69caa95",
+                      "size":  8624
+                  },
+                  {
+                      "path":  "js/board.js",
+                      "sha256":  "cf54b23a64b93b9976ebd951aa47355444bbf3700563b94e9d0b00afa8eaa547",
+                      "size":  7646
+                  },
+                  {
+                      "path":  "js/bots.js",
+                      "sha256":  "c4dd6ef7f665ac911b8a3415e0bea22d52d64adea7933cfa0fdcee5dd39fcd60",
+                      "size":  3908
+                  },
+                  {
+                      "path":  "js/coach.js",
+                      "sha256":  "24a2641b92dabd849395fb56cbbffd5c123715902c51649f5139b68d73498ede",
+                      "size":  6698
+                  },
+                  {
+                      "path":  "js/course.js",
+                      "sha256":  "86ec113e13ed6f4e28923b55c1aa7fc53a8733ef5139f2d440ab6a79f55584cb",
+                      "size":  38030
+                  },
+                  {
+                      "path":  "js/endgames.js",
+                      "sha256":  "b0ab9389fa1ad5b97956b09a35e2085c444365c551e12fdb87cdb3a53b693b8a",
+                      "size":  3733
+                  },
+                  {
+                      "path":  "js/engine.js",
+                      "sha256":  "7fe19d8db71aaa9875d5f74f28dcbe699488011d254d1a67c0224d99488c492e",
+                      "size":  5526
+                  },
+                  {
+                      "path":  "js/exercise.js",
+                      "sha256":  "7b27dc42da7061e9c176f5eba4b1207f5567038b6e0f8ca4e962b808d62c0882",
+                      "size":  9376
+                  },
+                  {
+                      "path":  "js/lessons.js",
+                      "sha256":  "2ebbdfd9dd5bf644a91599aa9cf9231bd4b072f96aa7a593fc24a3292bdde0f7",
+                      "size":  11641
+                  },
+                  {
+                      "path":  "js/openings.js",
+                      "sha256":  "6f44a406d83d8351511bc40216f18180ff6e21231ef87cd02bced7fddf3458b2",
+                      "size":  10988
+                  },
+                  {
+                      "path":  "js/play.js",
+                      "sha256":  "152565252f81c5034c8602281b679bbf7e1f073ddd9555460ccfcf7632f66fef",
+                      "size":  15890
+                  },
+                  {
+                      "path":  "js/progress.js",
+                      "sha256":  "7f0cadef855210ca2b76a32dd1362e17bbe4d8862ae43b8e5b3bf26404c74879",
+                      "size":  5560
+                  },
+                  {
+                      "path":  "js/puzzledb.js",
+                      "sha256":  "23b6bb19ced63231d070b96d734c7bdb22131608d58006d5db586a7a73a149d6",
+                      "size":  4351
+                  },
+                  {
+                      "path":  "js/puzzles.js",
+                      "sha256":  "06d6a4e60f23250a2dcea02ad4fe082df9d19dca9158ab3a5d882fcb0ba3df4c",
+                      "size":  7972
+                  },
+                  {
+                      "path":  "js/review.js",
+                      "sha256":  "eb8c17fd231b1c3744cc8a6fc18a27e89927d2f90abf722b9c25299635191ae1",
+                      "size":  14453
+                  },
+                  {
+                      "path":  "js/settings.js",
+                      "sha256":  "75940c7e4ecc838e7e17a7837f4541b05e60d0695085e3c19475f08ad9f025d4",
+                      "size":  6425
+                  },
+                  {
+                      "path":  "js/srs.js",
+                      "sha256":  "11be968ba786f4396ad8fc49b1c8ae7ad7fef2db6a98532139a657fd5d3ed42e",
+                      "size":  1719
+                  },
+                  {
+                      "path":  "js/ui.js",
+                      "sha256":  "1bc072a50901cecd836328c182fa81d294b46e3ddc7c510be8f5264c198d9304",
+                      "size":  1948
+                  },
+                  {
+                      "path":  "js/util.js",
+                      "sha256":  "953e1ee825c1b5ccfc70e330259c0b8de2bc8ada519df15da0e0fb933d8cf373",
+                      "size":  7826
+                  },
+                  {
+                      "path":  "puzzles/index.json",
+                      "sha256":  "91cdbd597e4038156d0a3cc734b9c0034e998c18ca65822f374f57d7c6846950",
+                      "size":  2916
+                  },
+                  {
+                      "path":  "puzzles/p-0300.json",
+                      "sha256":  "49e9d7beff594bbcca758ef55c1927a8d3bd4691742e403bc7ae7eb3c89c772b",
+                      "size":  17134
+                  },
+                  {
+                      "path":  "puzzles/p-0400.json",
+                      "sha256":  "127b83775fcf3dc20920cd75dd87ceac3ce60a146caa97a6b6780905cef7b1da",
+                      "size":  325142
+                  },
+                  {
+                      "path":  "puzzles/p-0500.json",
+                      "sha256":  "62fc0561fa9fe8943cde3655f2d4090a82d308991edb530fe76f4d65a40a5f47",
+                      "size":  407153
+                  },
+                  {
+                      "path":  "puzzles/p-0600.json",
+                      "sha256":  "f62c75aa93aef0ee0c168d29ab4ab5767da1a49cec72c11cb7c5fb50fc5f3b79",
+                      "size":  469166
+                  },
+                  {
+                      "path":  "puzzles/p-0700.json",
+                      "sha256":  "2257b7897c4d4b540300cb8863cd9b838c4c799fe06147ef45c53fad09be20bf",
+                      "size":  501232
+                  },
+                  {
+                      "path":  "puzzles/p-0800.json",
+                      "sha256":  "63f868e740ea92670e075a80eefd6d581bb3b40c6c37cc21134faaae58a44b6e",
+                      "size":  529562
+                  },
+                  {
+                      "path":  "puzzles/p-0900.json",
+                      "sha256":  "ad8e8f60fa51c406664301aca9c8bc8bdb74482acdea567f7b1081f0c098792f",
+                      "size":  541964
+                  },
+                  {
+                      "path":  "puzzles/p-1000.json",
+                      "sha256":  "1b9609f09cf91e0213801cfd586f6a1a7dba2edca57c9bea2a36f61e123a873b",
+                      "size":  551064
+                  },
+                  {
+                      "path":  "puzzles/p-1100.json",
+                      "sha256":  "aaf5e0bd7458094a9131c4339fd6c8a53f0866a48cd1761b8b7d3e761222730c",
+                      "size":  558288
+                  },
+                  {
+                      "path":  "puzzles/p-1200.json",
+                      "sha256":  "e4fde93f1b6312c60519c87a84be7ea752fec9d45dae107257be465af7bf79bd",
+                      "size":  565327
+                  },
+                  {
+                      "path":  "puzzles/p-1300.json",
+                      "sha256":  "85ca722e6beb5ed81165c5e02c050be62fa6e71770709481ceb6a618205a338a",
+                      "size":  570739
+                  },
+                  {
+                      "path":  "puzzles/p-1400.json",
+                      "sha256":  "920aa42b0fb4e21e494fa0f301af2ffacd9bdd8232741081c28253c91f4248a8",
+                      "size":  570134
+                  },
+                  {
+                      "path":  "puzzles/p-1500.json",
+                      "sha256":  "fbd26f033709b470df57f9c359e2afb62e03785f9f3afb50604bb121c183f08f",
+                      "size":  577005
+                  },
+                  {
+                      "path":  "puzzles/p-1600.json",
+                      "sha256":  "52f7d15418c1851bffc5d86f752ccbd12b9467856c539c144d50edee80e1a5db",
+                      "size":  580297
+                  },
+                  {
+                      "path":  "puzzles/p-1700.json",
+                      "sha256":  "4213af19a82903bc9dc9863a41f6757ed548fd10c1da4b4230f5e3c51e2823c6",
+                      "size":  581799
+                  },
+                  {
+                      "path":  "puzzles/p-1800.json",
+                      "sha256":  "3317be5fd386a9cd511f7e0619d655f1bf1ac0609501b6f97b33d357255c9c86",
+                      "size":  586029
+                  },
+                  {
+                      "path":  "puzzles/p-1900.json",
+                      "sha256":  "a7033fcb41df5d909c2485e0c1a70b618da8497aa04d8f2626245b5cede651ce",
+                      "size":  577695
+                  },
+                  {
+                      "path":  "puzzles/p-2000.json",
+                      "sha256":  "33bde4c8be5ff0a7fbf5ca23e97fda96ac1f18c13056eceb565224fbfc3f5f8f",
+                      "size":  580594
+                  },
+                  {
+                      "path":  "puzzles/p-2100.json",
+                      "sha256":  "8f87ed0cf13e3ef8f3dd9be19e1f814f0d8eb378036b96aa9dc160bb9530bb82",
+                      "size":  580059
+                  },
+                  {
+                      "path":  "puzzles/p-2200.json",
+                      "sha256":  "48bae094a1006044067e8cbfcbfa3f2095ef8a956fa383271a1f97ac7239c99d",
+                      "size":  569610
+                  },
+                  {
+                      "path":  "puzzles/p-2300.json",
+                      "sha256":  "321445ae57d63e1088abba08925d55e121d3d691dc3fc6666a40937ed2bc3552",
+                      "size":  565263
+                  },
+                  {
+                      "path":  "puzzles/p-2400.json",
+                      "sha256":  "8312ec5d3d1f52a13a0c6d848914a20f20df86febf69e4e34481aa278b2a8e43",
+                      "size":  552831
+                  },
+                  {
+                      "path":  "puzzles/p-2500.json",
+                      "sha256":  "e63bbea88033ab51cf375e091738d55761318b1cf143c8134b640b98539bc893",
+                      "size":  528200
+                  },
+                  {
+                      "path":  "puzzles/p-2600.json",
+                      "sha256":  "8a6af3007a6e3459ef430694699d59b09233ae60afd17dfc400b72b6e621179a",
+                      "size":  499436
+                  },
+                  {
+                      "path":  "puzzles/p-2700.json",
+                      "sha256":  "0ffe0e8741e5fd626478be7ba08bcddf39957fa2e72d7828c62ae458e4fcd7ef",
+                      "size":  426687
+                  },
+                  {
+                      "path":  "puzzles/p-2800.json",
+                      "sha256":  "00dad71cd7d1c3efa557c1d59201bb8bb50f544fa7508a80988f2365d3c471e7",
+                      "size":  77764
+                  },
+                  {
+                      "path":  "puzzles/p-2900.json",
+                      "sha256":  "a38bd522c56b729f94a52fca4af06e9254e9cb1649839852eb15ab61d0d9e2a4",
+                      "size":  10065
+                  },
+                  {
+                      "path":  "vendor/chess.js",
+                      "sha256":  "0fd3d85b712fd650987416ebdc9e85a97406dbc69cb759a2179e96cc7770f16d",
+                      "size":  107018
+                  },
+                  {
+                      "path":  "vendor/chess.js-LICENSE.txt",
+                      "sha256":  "0b3a3c2b4432a26bb18f9d06f5bba4de015bcc980306b7db28b06025495e2186",
+                      "size":  1315
+                  },
+                  {
+                      "path":  "vendor/chessground-LICENSE.txt",
+                      "sha256":  "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+                      "size":  35147
+                  },
+                  {
+                      "path":  "vendor/chessground.css",
+                      "sha256":  "34764986faf8349a2d7ec24f442c3e93170617912438492bb432ba99cce04d80",
+                      "size":  17993
+                  },
+                  {
+                      "path":  "vendor/chessground.js",
+                      "sha256":  "878c755e2aa1105d646d149266817fd96ecabe9bbefca65f445306273ab7196b",
+                      "size":  32686
+                  },
+                  {
+                      "path":  "vendor/stockfish-19-lite-single.js",
+                      "sha256":  "2ecba87750dc4dbd47085c1975610980f0cedba87ebab2e47a91f43ba5c3404c",
+                      "size":  28360
+                  },
+                  {
+                      "path":  "vendor/stockfish-19-lite-single.wasm",
+                      "sha256":  "ee4f115bdb2d32cadf96cada104a05b5ec257d7ad6f57582190b49bc71f096de",
+                      "size":  1845971
+                  },
+                  {
+                      "path":  "vendor/stockfish-LICENSE.txt",
+                      "sha256":  "0b383d5a63da644f628d99c33976ea6487ed89aaa59f0b3257992deac1171e6b",
+                      "size":  35821
+                  }
+              ]
+}
