@@ -34,7 +34,7 @@ export function playSetup(back) {
     return h('span', { class: 'group' }, ...btns);
   };
   scrollPage(
-    h('div', { class: 'intro' }, h('b', {}, 'Tip from the research: '), 'players improve fastest when they ', h('b', {}, 'review every game'), ' they play, and longer games teach more than quick ones. After each game the coach goes through it with you.'),
+    h('div', { class: 'intro' }, h('b', {}, 'Tip from the research: '), 'in a study of 44,213 online players, practice raised ratings more per hour than playing did. So ', h('b', {}, 'review every game'), ' you play: that turns it into practice. After each game the coach goes through it with you.'),
     h('h2', {}, 'Opponent'), botList,
     h('div', { class: 'opts' },
       h('div', { class: 'opt' }, h('b', {}, 'Your colour'), group('color', [['white', 'White'], ['black', 'Black'], ['random', 'Random']])),
@@ -275,7 +275,7 @@ export function startGame(cfg, back, saved) {
     const title = score === 1 ? 'You won!' : score === .5 ? 'Draw' : `${bot.name} won`;
     status.textContent = `${title} (${reason}).`;
     modal(title, h('div', {}, h('p', {}, `${result} by ${reason}.`), ratingText ? h('p', { class: 'xp' }, ratingText) : null,
-      h('p', {}, h('b', {}, 'Now review the game. '), 'Going through your games with the coach is the habit that makes players improve fastest.')),
+      h('p', {}, h('b', {}, 'Now review the game. '), 'Learning from your own mistakes is one of the best kinds of practice.')),
     [['Review with the coach', () => openReview(record, back), 'primary'], ['Rematch', () => startGame({ ...game.cfg, color: game.cfg.color }, back)], ['Done', back]]);
   }
 

@@ -1,6 +1,6 @@
 // Game review: Stockfish goes through every move, the coach marks the mistakes, explains them in words,
-// and turns your worst moments into positions to practise. Reviewing your own games is the training habit
-// with the strongest link to improvement in the research behind this app.
+// and turns your worst moments into positions to practise. Reviewing your own games is one of the training habits
+// linked to improvement in the research behind this app (lessons are the other).
 import { Board, Chess, parseUci } from './board.js';
 import { engine, winPct, scoreCp, moveAccuracy, evalText } from './engine.js';
 import { classify, explain, CLASS_WORD, sanOf } from './coach.js';

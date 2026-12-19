@@ -88,6 +88,6 @@ export function settings(back) {
     panel('App updates', version, updateText, h('div', { class: 'row' }, checkBtn, updateBtn, revertBtn)),
     panel('Backup', h('small', {}, 'Your progress is kept on this tablet only. A backup is a block of text you can keep safe and paste back in later.'), backupBox, h('div', { class: 'row' }, copyBtn, restoreBtn)),
     panel('Progress', row('Erase everything', 'Lessons, ratings, games and reviews. This cannot be undone.', resetBtn)),
-    panel('About', h('small', {}, 'Chess engine: Stockfish 19 (GPL v3), by the Stockfish developers, built for the web by Nathan Rugg. Board: Chessground by Lichess (GPL v3). Rules: chess.js (BSD). Puzzles: the Lichess puzzle database (CC0). Pieces: Colin M.L. Burnett (cburnett set).'))));
+    panel('About', h('small', {}, 'Chess engine: Stockfish 19 (GPL v3), by the Stockfish developers, built for the web by Nathan Rugg. Board: Chessground by Lichess (GPL v3). Rules: chess.js (BSD). Puzzles: the Lichess puzzle database (CC0). Pieces: Colin M.L. Burnett (cburnett set, CC BY-SA 3.0).'))));
   if (here && !Updates.info) Updates.check();
 }

@@ -1,8 +1,8 @@
 {
-    "build":  1,
-    "name":  "1.0.0",
+    "build":  2,
+    "name":  "1.0.1",
     "shell":  1,
-    "notes":  "First version.",
+    "notes":  "Opponent 14 is now Grandmaster Gus, and clearer advice about practice.",
     "files":  [
                   {
                       "path":  "board-themes.css",
@@ -21,13 +21,13 @@
                   },
                   {
                       "path":  "version.json",
-                      "sha256":  "8d6e8db61a8d7c31bc1eddda6b1759a871a7cf09b029ab225142270a78c6011b",
-                      "size":  95
+                      "sha256":  "6ea4818247e1432fd239f1bc801b16aa61f0da8bfd2fa5eb1c5843b744c2cb31",
+                      "size":  151
                   },
                   {
                       "path":  "js/app.js",
-                      "sha256":  "a9eba1ac2741d69e503e953f3738020c6fc036a5ac127be5407d8b70d69caa95",
-                      "size":  8624
+                      "sha256":  "0f0d73d924e26f03497d52107670cf407ca3ebba9c03d73362a611cc9c1651ef",
+                      "size":  8625
                   },
                   {
                       "path":  "js/board.js",
@@ -36,8 +36,8 @@
                   },
                   {
                       "path":  "js/bots.js",
-                      "sha256":  "c4dd6ef7f665ac911b8a3415e0bea22d52d64adea7933cfa0fdcee5dd39fcd60",
-                      "size":  3908
+                      "sha256":  "6be7a58c39e87049b2fb728bdcb13b72a02cdf598f53ddd52d6fa929e7261b09",
+                      "size":  3909
                   },
                   {
                       "path":  "js/coach.js",
@@ -76,8 +76,8 @@
                   },
                   {
                       "path":  "js/play.js",
-                      "sha256":  "152565252f81c5034c8602281b679bbf7e1f073ddd9555460ccfcf7632f66fef",
-                      "size":  15890
+                      "sha256":  "a43a0ec794aede3b32349fd39c59d2dbc86ed3db28b9b5808d988f0d68e1178b",
+                      "size":  15916
                   },
                   {
                       "path":  "js/progress.js",
@@ -96,13 +96,13 @@
                   },
                   {
                       "path":  "js/review.js",
-                      "sha256":  "eb8c17fd231b1c3744cc8a6fc18a27e89927d2f90abf722b9c25299635191ae1",
-                      "size":  14453
+                      "sha256":  "e0e75ed22084979dbb466fcd275d8aa3e4e0f5351388540244f743d3de0bd525",
+                      "size":  14468
                   },
                   {
                       "path":  "js/settings.js",
-                      "sha256":  "75940c7e4ecc838e7e17a7837f4541b05e60d0695085e3c19475f08ad9f025d4",
-                      "size":  6425
+                      "sha256":  "60eb2e9e52a227fcac96ceac5113c1979ebc604faac4876cb10a103c00f09d0e",
+                      "size":  6439
                   },
                   {
                       "path":  "js/srs.js",

@@ -18,7 +18,7 @@ export const BOTS = [
   { id: 11, name: 'Jonas', elo: 1900, about: 'A strong club player.', uci: 1900 },
   { id: 12, name: 'Kai', elo: 2100, about: 'Expert strength.', uci: 2100 },
   { id: 13, name: 'Lena', elo: 2300, about: 'Master strength.', uci: 2300 },
-  { id: 14, name: 'Magnus Machine', elo: 2500, about: 'Grandmaster strength.', uci: 2500 },
+  { id: 14, name: 'Grandmaster Gus', elo: 2500, about: 'Grandmaster strength.', uci: 2500 },
   { id: 15, name: 'Stockfish 19', elo: 3000, about: 'Full strength on this tablet. Not meant to be beaten.', full: true },
 ];
 

@@ -31,7 +31,7 @@ function plan() {
   const due = dueCards().filter(c => c.kind !== 'opening').length;
   const dueLines = ALL_LINES.filter(l => { const c = d.srs['o:' + l.id]; return c && c.due <= Date.now(); }).length;
   const unreviewed = d.games.slice().reverse().find(g => !g.review && g.moves.length >= 10);
-  if (unreviewed) items.push({ done: false, label: `Review your game against ${unreviewed.botName}`, why: 'The most useful thing you can do: learn from your own mistakes.', go: () => openReview(unreviewed, home) });
+  if (unreviewed) items.push({ done: false, label: `Review your game against ${unreviewed.botName}`, why: 'One of the best kinds of practice: learn from your own mistakes.', go: () => openReview(unreviewed, home) });
   if (due) items.push({ done: false, label: `Review ${due} position${due > 1 ? 's' : ''} you got wrong`, why: 'Spaced repetition makes the lessons stick.', go: () => review(home) });
   const nl = nextLesson();
   items.push({ done: t.lessons > 0, label: nl ? `Lesson: ${nl.title}` : 'Replay a lesson for 3 stars', why: nl ? nl.unit.title : 'Every lesson is complete!', go: () => nl ? openLesson(nl, home) : null });
